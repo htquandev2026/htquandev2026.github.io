@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Idiom Quest: Picture Puzzle</title>
+<meta name="description" content="Guess 300 American idioms from colorful pictures. A new Daily Puzzle every day, hints when you're stuck, and the meaning of every saying. Works offline.">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #FFF4E4; --ink: #2B2140; --muted: #6E6283; --card: #FFFFFF;
+    --accent: #FF6B4A; --accent-ink: #FFFFFF; --line: #F1DDBF; --sun: #FFC93C;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #1B1530; --ink: #F7F0E6; --muted: #B8AECF; --card: #2D2548;
+      --accent: #FF7A5C; --accent-ink: #1B1530; --line: #3B3159;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #1B1530; --ink: #F7F0E6; --muted: #B8AECF; --card: #2D2548;
+    --accent: #FF7A5C; --accent-ink: #1B1530; --line: #3B3159;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: Nunito, system-ui, sans-serif; font-weight: 700; line-height: 1.5;
+  }
+  main { max-width: 960px; margin: 0 auto; padding: 0 16px 48px; }
+  header { display: flex; align-items: center; gap: 12px; padding: 20px 0; }
+  header img { width: 48px; height: 48px; border-radius: 12px; }
+  header span { font-size: 22px; font-weight: 900; }
+  h1, h2, h3, header span { font-family: Fredoka, Nunito, system-ui, sans-serif; font-weight: 700; }
+  .hero { display: grid; gap: 24px; grid-template-columns: 1fr; align-items: center; padding: 16px 0 32px; }
+  @media (min-width: 760px) { .hero { grid-template-columns: 1fr 1.1fr; } }
+  .hero h1 { font-size: clamp(34px, 6vw, 54px); line-height: 1.08; margin: 0 0 12px; }
+  .hero p { font-size: 19px; color: var(--muted); margin: 0 0 20px; }
+  .hero img { width: 100%; border-radius: 24px; border: 3px solid #2B2140; box-shadow: 0 6px 0 #2B2140; display: block; }
+  .badges { display: flex; flex-wrap: wrap; gap: 10px; }
+  .badge {
+    display: inline-block; padding: 12px 20px; border-radius: 999px; text-decoration: none;
+    background: var(--accent); color: var(--accent-ink); font-weight: 900;
+  }
+  .badge.soon { background: var(--card); color: var(--muted); border: 2px solid var(--line); }
+  .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+  .card { background: var(--card); border-radius: 20px; padding: 20px; border: 2px solid var(--line); }
+  .card h3 { margin: 0 0 6px; font-size: 20px; }
+  .card p { margin: 0; color: var(--muted); }
+  .card a, footer a { color: var(--ink); }
+  h2 { font-size: 30px; margin: 40px 0 16px; }
+  details { background: var(--card); border: 2px solid var(--line); border-radius: 16px; padding: 14px 18px; margin-bottom: 10px; }
+  summary { cursor: pointer; font-weight: 900; }
+  details p { color: var(--muted); margin: 10px 0 0; }
+  footer { border-top: 2px solid var(--line); margin-top: 48px; padding-top: 20px; color: var(--muted); font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="">
+    <span>Idiom Quest</span>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>Look at the picture. Guess the idiom.</h1>
+      <p>Raining cats and dogs? Piece of cake? Each level hides a famous American saying inside a cartoon scene. Spell it out, then learn what it really means.</p>
+      <div class="badges">
+        <!-- Thay bằng link App Store / Google Play khi app đã được duyệt. -->
+        <span class="badge soon">Coming soon to the App Store</span>
+        <span class="badge soon">Coming soon to Google Play</span>
+      </div>
+    </div>
+    <img src="hero.jpg" alt="Three screens from Idiom Quest: guessing an idiom from a picture, the meaning after a win, and the Daily Puzzle">
+  </section>
+
+  <h2>How it plays</h2>
+  <div class="grid">
+    <div class="card"><h3>300 picture puzzles</h3><p>From easy warm-ups to real brain-teasers. Every detail in the picture is a clue.</p></div>
+    <div class="card"><h3>Learn the meaning</h3><p>Every answer comes with a plain-English explanation of what the idiom means.</p></div>
+    <div class="card"><h3>Daily Puzzle</h3><p>A new picture every day, the same for every player. Keep your streak going.</p></div>
+    <div class="card"><h3>Hints when you're stuck</h3><p>Reveal a letter or clear away the extra letters, paid for with coins you earn by playing.</p></div>
+    <div class="card"><h3>Great for English learners</h3><p>Pick up the everyday sayings that make English sound natural.</p></div>
+    <div class="card"><h3>Light or dark</h3><p>Bright sticker-style art, cheerful music, and a dark theme for evening play.</p></div>
+  </div>
+
+  <h2 id="support">Support</h2>
+  <details>
+    <summary>How do I play?</summary>
+    <p>Look at the picture, then tap the letters at the bottom to spell the idiom. Tap a filled box to send its letter back. When every box is filled and the answer is right, you win coins and the next level opens.</p>
+  </details>
+  <details>
+    <summary>I'm stuck on a level.</summary>
+    <p>Use <b>Reveal</b> to show one correct letter, or <b>Remove</b> to clear away every letter that isn't in the answer. Both cost coins. You earn coins by solving levels and the Daily Puzzle.</p>
+  </details>
+  <details>
+    <summary>Do I need an account or internet?</summary>
+    <p>No account is needed. The puzzles and pictures are inside the app, so you can play offline.</p>
+  </details>
+  <details>
+    <summary>I got a new phone. Where is my progress?</summary>
+    <p>Progress and coins are saved only on your device, so they do not move to a new phone. If you bought something in the app, open the Store and tap <b>Restore purchases</b>.</p>
+  </details>
+  <details>
+    <summary>How do I turn off the music or sounds?</summary>
+    <p>Tap the gear button on the home screen. Music, sound effects and the light or dark theme are all there.</p>
+  </details>
+  <div class="card">
+    <h3>Still need help?</h3>
+    <p>Email us at <a href="mailto:htquandev2026@gmail.com?subject=Idiom%20Quest%20support">htquandev2026@gmail.com</a> and tell us your phone model. We usually reply within two days.</p>
+  </div>
+
+  <footer>
+    <p><a href="privacy.html">Privacy policy</a> · <a href="#support">Support</a> · Contact: <a href="mailto:htquandev2026@gmail.com">htquandev2026@gmail.com</a></p>
+    <p>Also by us: <a href="../">Animal World</a> · <a href="../prehistoricworld/">Prehistoric World</a> · <a href="../phonesdown/">Phones Down</a></p>
+  </footer>
+</main>
+</body>
+</html>
