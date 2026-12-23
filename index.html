@@ -5,92 +5,91 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Animal World: Real Animals for Kids</title>
 <meta name="description" content="Meet 260 real animals with real photos, videos and sounds. Games, fun facts and a sticker album for kids 3-8. No ads, works offline.">
+<meta name="theme-color" content="#8AD6F7">
+<meta property="og:title" content="Animal World: Real Animals for Kids">
+<meta property="og:description" content="Meet 260 real animals with real photos, videos and sounds. Games, fun facts and a sticker album for kids 3-8. No ads, works offline.">
+<meta property="og:image" content="https://htquandev2026.github.io/hero.jpg">
 <link rel="icon" href="icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;900&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --bg: #FFF6E5; --ink: #2B2420; --muted: #6B5E55; --card: #FFFFFF;
-    --accent: #FF8A3D; --accent-ink: #FFFFFF; --line: #F0E0C8;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
-      --bg: #1E1A17; --ink: #F5EDE4; --muted: #BFB2A6; --card: #2A2420;
-      --accent: #FF9A55; --accent-ink: #1E1A17; --line: #3A322C;
-    }
-  }
-  :root[data-theme="dark"] {
-    --bg: #1E1A17; --ink: #F5EDE4; --muted: #BFB2A6; --card: #2A2420;
-    --accent: #FF9A55; --accent-ink: #1E1A17; --line: #3A322C;
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0; background: var(--bg); color: var(--ink);
-    font-family: Nunito, system-ui, sans-serif; font-weight: 700; line-height: 1.5;
-  }
-  main { max-width: 960px; margin: 0 auto; padding: 0 16px 48px; }
-  header { display: flex; align-items: center; gap: 12px; padding: 20px 0; }
-  header img { width: 48px; height: 48px; border-radius: 12px; }
-  header span { font-size: 22px; font-weight: 900; }
-  .hero { display: grid; gap: 24px; grid-template-columns: 1fr; align-items: center; padding: 16px 0 32px; }
-  @media (min-width: 760px) { .hero { grid-template-columns: 1.1fr 1fr; } }
-  .hero h1 { font-size: clamp(32px, 6vw, 52px); line-height: 1.1; margin: 0 0 12px; font-weight: 900; }
-  .hero p { font-size: 19px; color: var(--muted); margin: 0 0 20px; }
-  .hero img { width: 100%; border-radius: 28px; border: 6px solid var(--card); box-shadow: 0 10px 30px rgba(0,0,0,.15); }
-  .badges { display: flex; flex-wrap: wrap; gap: 10px; }
-  .badge {
-    display: inline-block; padding: 12px 20px; border-radius: 999px; text-decoration: none;
-    background: var(--accent); color: var(--accent-ink); font-weight: 900;
-  }
-  .badge.soon { background: var(--card); color: var(--muted); border: 2px solid var(--line); }
-  .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
-  .card { background: var(--card); border-radius: 20px; padding: 20px; border: 2px solid var(--line); }
-  .card h3 { margin: 0 0 6px; font-size: 19px; font-weight: 900; }
-  .card p { margin: 0; color: var(--muted); }
-  h2 { font-size: 28px; font-weight: 900; margin: 40px 0 16px; }
-  footer { border-top: 2px solid var(--line); margin-top: 48px; padding-top: 20px; color: var(--muted); font-size: 15px; }
-  footer a { color: var(--ink); }
-</style>
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preload" href="nunito-900.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="sky" aria-hidden="true"></div>
 <main>
-  <header>
-    <img src="icon.png" alt="">
-    <span>Animal World</span>
+  <nav class="topbar"><a href="#grown-ups">For grown-ups</a><a href="#support">Support</a></nav>
+
+  <header class="hero">
+    <img class="logo" src="logo.webp" alt="Animal World" width="880" height="312">
+    <h1>Meet 260 real animals</h1>
+    <p>See real photos and videos, hear real roars and songs, play games and fill a sticker album. Made for kids aged 3 to 8.</p>
+    <div class="badges">
+      <a class="chunky" href="https://apps.apple.com/us/app/animal-world-real-animals/id6826052485"><span class="disc"><svg class="icon" aria-hidden="true"><use href="icons.svg#star"/></svg></span><span><small>Download on the</small>App Store</span></a>
+      <!-- Khi có trên Google Play: đổi span thành <a class="chunky sun" href="link"> và bỏ "Coming soon". -->
+      <span class="chunky sun"><span class="disc"><svg class="icon" aria-hidden="true"><use href="icons.svg#play_arrow"/></svg></span><span><small>Coming soon to</small>Google Play</span></span>
+    </div>
   </header>
 
-  <section class="hero">
-    <div>
-      <h1>Real animals, real sounds.</h1>
-      <p>Meet 260 real animals with real photos, video clips and recorded sounds. Games, fun facts read aloud and a sticker album for kids aged 3 to 8.</p>
-      <div class="badges">
-        <!-- Thay link Google Play khi app đã được duyệt. -->
-        <a class="badge" href="https://apps.apple.com/us/app/animal-world-real-animals/id6826052485">Download on the App Store</a>
-        <span class="badge soon">Coming soon to Google Play</span>
-      </div>
-    </div>
-    <img src="hero.jpg" alt="A red panda looking at the camera">
+  <div class="screens">
+    <img class="screen" src="screen-detail.webp" width="540" height="1174" alt="The lion page: a photo, buttons for its roar and videos, and a map of where it lives">
+    <img class="screen" src="screen-home.webp" width="540" height="1174" alt="Home screen with buttons for games and stickers, and cards for the animals">
+    <img class="screen" src="screen-games.webp" width="540" height="1174" alt="A game asking which of two animals is bigger">
+  </div>
+
+  <section aria-labelledby="meet">
+    <div class="head" style="--c:var(--coral)"><span class="disc"><svg class="icon" aria-hidden="true"><use href="icons.svg#public"/></svg></span><h2 id="meet">Animals</h2><span class="count">260 animals</span></div>
+    <ul class="cards">
+      <li class="panel"><img src="cards/lion.webp" width="360" height="360" loading="lazy" alt=""><h3>Lion</h3><p>A roar you can hear</p></li>
+      <li class="panel"><img src="cards/panda.webp" width="360" height="360" loading="lazy" alt=""><h3>Giant panda</h3><p>Eats bamboo all day long</p></li>
+      <li class="panel"><img src="cards/elephant.webp" width="360" height="360" loading="lazy" alt=""><h3>Elephant</h3><p>The biggest animal on land</p></li>
+      <li class="panel"><img src="cards/giraffe.webp" width="360" height="360" loading="lazy" alt=""><h3>Giraffe</h3><p>The tallest animal of all</p></li>
+      <li class="panel"><img src="cards/dog.webp" width="360" height="360" loading="lazy" alt=""><h3>Dog</h3><p>A child's best friend</p></li>
+      <li class="panel"><img src="cards/dolphin.webp" width="360" height="360" loading="lazy" alt=""><h3>Dolphin</h3><p>Leaps out of the water</p></li>
+      <li class="panel"><img src="cards/parrot.webp" width="360" height="360" loading="lazy" alt=""><h3>Macaw</h3><p>Red, yellow and blue</p></li>
+      <li class="panel"><img src="cards/butterfly.webp" width="360" height="360" loading="lazy" alt=""><h3>Butterfly</h3><p>Sips nectar from flowers</p></li>
+    </ul>
+    <p class="note">In the app you will find six groups: Wild, Farm, Birds, Water, Bugs, and Reptiles &amp; frogs.</p>
   </section>
 
-  <h2>What kids will love</h2>
-  <div class="grid">
-    <div class="card"><h3>260 real animals</h3><p>Farm, wild, birds, ocean life, bugs, reptiles and frogs. Every one is a real photo, not a cartoon.</p></div>
-    <div class="card"><h3>Videos and sounds</h3><p>Watch animals swim, fly, eat and play, and hear their real roars, songs and calls.</p></div>
-    <div class="card"><h3>Games for two ages</h3><p>Simple picture games for little ones, and trickier questions about food, size and homes for big kids.</p></div>
-    <div class="card"><h3>Learn English</h3><p>Fun facts are read aloud, with each word lit up as it is spoken.</p></div>
-  </div>
+  <section aria-labelledby="inside">
+    <div class="head" style="--c:var(--grape)"><span class="disc"><svg class="icon" aria-hidden="true"><use href="icons.svg#extension"/></svg></span><h2 id="inside">Let's explore!</h2></div>
+    <div class="rows">
+      <div class="row" style="--c:#C2410C"><span class="disc"><svg class="icon" aria-hidden="true"><use href="icons.svg#play_arrow"/></svg></span><div><h3>Real videos</h3><p>Watch animals walk, swim, fly, eat and play in short clips.</p></div></div>
+      <div class="row" style="--c:#12806F"><span class="disc"><svg class="icon" aria-hidden="true"><use href="icons.svg#volume_up"/></svg></span><div><h3>Real sounds, facts read aloud</h3><p>Hear roars, songs and croaks. Each word lights up as it is read.</p></div></div>
+      <div class="row" style="--c:#2873C4"><span class="disc"><svg class="icon" aria-hidden="true"><use href="icons.svg#public"/></svg></span><div><h3>Where they live</h3><p>A world map shows the home of every animal, and a picture shows how big it is next to a child.</p></div></div>
+      <div class="row" style="--c:#7446DC"><span class="disc"><svg class="icon" aria-hidden="true"><use href="icons.svg#extension"/></svg></span><div><h3>Five games, two levels</h3><p>Picture games for ages 3 to 5, and trickier questions for ages 6 to 8.</p></div></div>
+      <div class="row" style="--c:#A8610A"><span class="disc"><svg class="icon" aria-hidden="true"><use href="icons.svg#star"/></svg></span><div><h3>A sticker album</h3><p>Every animal you meet becomes a sticker. Right answers add a shiny star.</p></div></div>
+      <div class="row" style="--c:#B8326F"><span class="disc"><svg class="icon" aria-hidden="true"><use href="icons.svg#music_note"/></svg></span><div><h3>Music and playful sounds</h3><p>Soft background music and button sounds, easy to turn off.</p></div></div>
+    </div>
+  </section>
 
-  <h2>Made for families</h2>
-  <div class="grid">
-    <div class="card"><h3>No ads, no tracking</h3><p>No accounts and no data collection. See our <a href="privacy.html">privacy policy</a>.</p></div>
-    <div class="card"><h3>Works offline</h3><p>Everything is inside the app, so there is no internet needed on trips.</p></div>
-    <div class="card"><h3>Grown-up controls</h3><p>Daily play-time limit, plus purchases and settings behind a grown-up gate.</p></div>
-  </div>
+  <section aria-labelledby="grown-ups">
+    <div class="head" style="--c:var(--teal)"><span class="disc"><svg class="icon" aria-hidden="true"><use href="icons.svg#lock"/></svg></span><h2 id="grown-ups">For grown-ups</h2></div>
+    <ul class="panel facts">
+      <li><svg class="icon" aria-hidden="true"><use href="icons.svg#block"/></svg><div><h3>No ads, no tracking</h3><p>No accounts and no data collection. Read our <a href="privacy.html">privacy policy</a>.</p></div></li>
+      <li><svg class="icon" aria-hidden="true"><use href="icons.svg#wifi_off"/></svg><div><h3>Works offline</h3><p>Everything is inside the app, so it works on planes and long drives.</p></div></li>
+      <li><svg class="icon" aria-hidden="true"><use href="icons.svg#timer"/></svg><div><h3>Daily play-time limit</h3><p>Choose 15, 30, 45 or 60 minutes a day. Settings and purchases sit behind a grown-up question.</p></div></li>
+      <li><svg class="icon" aria-hidden="true"><use href="icons.svg#lock_open"/></svg><div><h3>Try before you buy</h3><p>53 Wild and Farm animals are free, plus a few in every pack. One-time purchases unlock the rest, for good.</p></div></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="support">
+    <div class="head" style="--c:var(--blue)"><span class="disc"><svg class="icon" aria-hidden="true"><use href="icons.svg#mail"/></svg></span><h2 id="support">Support</h2></div>
+    <details class="panel"><summary>I bought a pack but it is locked</summary><p>Tap the small lock on the home screen, answer the question, then tap "Restore purchases". Use the same store account you bought it with. All packs also unlocks the rest of the Wild and Farm animals; the Birds, Water and Critters packs do not.</p></details>
+    <details class="panel"><summary>I cannot hear the voice</summary><p>Turn up the media volume and check that no Bluetooth speaker or headphones are connected. If it is still silent, close the app and open it again.</p></details>
+    <details class="panel"><summary>How do I turn off the music?</summary><p>Tap the music note at the top left of the home screen. To turn off sound effects too, open the "For grown-ups" area and look under "Sound".</p></details>
+    <details class="panel"><summary>How do I set a play-time limit?</summary><p>Tap the small lock on the home screen, answer the question, then choose a limit under "Daily play time".</p></details>
+    <details class="panel"><summary>Does it need the internet?</summary><p>No. Only buying a pack or restoring it needs a connection.</p></details>
+    <div class="panel help">
+      <div><h3>Something else?</h3><p>Tell us your device and what happened.</p></div>
+      <a class="chunky" href="mailto:htquandev2026@gmail.com?subject=Animal%20World%20support"><span class="disc"><svg class="icon" aria-hidden="true"><use href="icons.svg#mail"/></svg></span>htquandev2026@gmail.com</a>
+    </div>
+  </section>
 
   <footer>
-    <p>Photos, videos and sounds come from Wikimedia Commons and Creative Commons creators; full credits are inside the app.</p>
-    <p><a href="privacy.html">Privacy policy</a> · Contact: <a href="mailto:htquandev2026@gmail.com">htquandev2026@gmail.com</a> · Also by us: <a href="prehistoricworld/">Prehistoric World</a></p>
+    <p><a href="privacy.html">Privacy policy</a> · Also by us: <a href="prehistoricworld/">Prehistoric World</a>, <a href="spaceworld/">Space World</a>, <a href="vehicleworld/">Vehicle World</a></p>
+    <p>Photos, videos and animal sounds come from Wikimedia Commons and Creative Commons creators; full credits are inside the app.</p>
+    <p class="credits">Pictures on this page, cropped and resized. <a href="https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_male_6y.jpg">Lion</a>: Charles J. Sharp, CC BY-SA 4.0; <a href="https://commons.wikimedia.org/wiki/File:Panda_géant_(Ailuropoda_melanoleuca)_(1).jpg">Giant panda</a>: Gzen92, CC BY-SA 4.0; <a href="https://commons.wikimedia.org/wiki/File:African_elephant_(Loxodonta_africana)_2.jpg">Elephant</a>: Charles J. Sharp, CC BY-SA 4.0; <a href="https://commons.wikimedia.org/wiki/File:Three_giraffes_01.jpg">Giraffe</a>: Byrdyak, CC BY-SA 4.0; <a href="https://commons.wikimedia.org/wiki/File:Callie_the_golden_retriever_puppy.jpg">Dog</a>: MichaelMcPhee, CC BY 3.0; <a href="https://commons.wikimedia.org/wiki/File:010_Atlantic_bottlenose_dolphin_jumping_at_Pelican_point_Photo_by_Giles_Laurent.jpg">Dolphin</a>: Giles Laurent, CC BY-SA 4.0; <a href="https://commons.wikimedia.org/wiki/File:Scarlet_Macaws_at_Uvita_Beach,_Costa_Rica_03.jpg">Macaw</a>: Satdeep Gill, CC BY-SA 4.0; <a href="https://commons.wikimedia.org/wiki/File:Monarch_In_May.jpg">Butterfly</a>: Kenneth Dwain Harrelson, CC BY-SA 3.0.</p>
   </footer>
 </main>
 </body>
